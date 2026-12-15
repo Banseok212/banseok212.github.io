@@ -1,4 +1,13 @@
 # 최신 소식 — 위에 있는 것이 최신. 첫 화면에 최대 6개까지 나와요. (날짜는 월 단위로 표시)
+- date: 2026-12-10
+  tag: "Project"
+  text: "Completed a KDCA genomics project on antimicrobial-resistant pathogens: whole-genome analysis of carbapenem-resistant P. aeruginosa and E. coli and multidrug-resistant Candida auris, plus RNA-seq of an antibacterial PNA."
+- date: 2026-11-16
+  tag: "Accepted"
+  text: "Our gut-microbiome signature for age-group classification in a large Korean cohort is accepted in Frontiers in Aging (co-first author)."
+- date: 2026-10-01
+  tag: "Project"
+  text: "Completed MLST typing of 250 vancomycin-resistant Enterococcus faecium isolates for the KDCA National Institute of Health."
 - date: 2026-07-01
   tag: "Submission"
   text: "First-author manuscript on gut-microbiome age prediction in a large Korean cohort submitted for publication."

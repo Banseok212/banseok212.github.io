@@ -8,15 +8,16 @@
   quote: "The microbiome changes with age and disease. With enough samples, a model can read those changes."
   body: >
     I build machine-learning models on 16S rRNA microbiome data from large Korean cohorts.
-    Examples include a gut-age classifier built on a large Korean cohort and a model that grades
-    periodontitis severity. Iterative feature selection and multivariable statistics narrow
-    each model to a small, interpretable set of biomarker genera. Every model is then tested
-    on independent external cohorts.
+    Examples include a 10-genus signature that classifies age groups in a Korean cohort of
+    3,659 people and a model that grades periodontitis severity. Feature selection inside nested
+    cross-validation and covariate-adjusted statistics narrow each model to a small, interpretable
+    set of biomarker genera. Every model is then tested on held-out data and independent
+    external cohorts.
   methods: ["16S rRNA amplicon", "Random Forest / XGBoost", "MaAsLin2 · LEfSe", "Diversity analysis", "External validation"]
   topic: "Microbiome"
   projects:
-    - { title: "Gut microbiome age prediction & longevity-associated markers", period: "2025 – 2026", partner: "Accugene (internal)", note: "First author" }
-    - { title: "Oral microbiome classifier for periodontitis severity", period: "2024.07 – 2025.05", partner: "Seoul National University Bundang Hospital", note: "" }
+    - { title: "Gut microbiome signature for age-group classification", period: "2025 – 2026", partner: "Accugene (internal)", note: "Frontiers in Aging 2026 · co-first author" }
+    - { title: "Oral microbiome classifier for periodontitis severity", period: "2024.07 – 2025.05", partner: "Seoul National University Bundang Hospital", note: "PLOS ONE 2026" }
     - { title: "Gut microbiome & blood markers after red ginseng intake in obesity", period: "2023.11 – 2025.05", partner: "Korea Ginseng Corp. R&D", note: "" }
     - { title: "Gut microbiome changes under Korean-medicine treatment for atopic dermatitis", period: "2021.02 – 2022.01", partner: "Korea Institute of Oriental Medicine", note: "" }
 
@@ -35,6 +36,23 @@
   projects:
     - { title: "Whole-genome diagnostic for measles virus", period: "2025.06 – 2025.11", partner: "Korea Disease Control and Prevention Agency (KDCA)", note: "" }
     - { title: "Universal primers for Rift Valley fever virus whole-genome sequencing", period: "2020.12 – 2022.01", partner: "Korea Health Industry Development Institute", note: "Scientific Reports 2023" }
+
+- id: amr-genomics
+  label: "AMR genomics"
+  title: "Antimicrobial Resistance Genomics"
+  summary: "Whole-genome sequencing, sequence typing, and transcriptomics of drug-resistant bacteria and fungi for national surveillance."
+  quote: "Knowing which clone carries which resistance gene is the first step in stopping its spread."
+  body: >
+    I analyze drug-resistant pathogens for the Korea Disease Control and Prevention Agency.
+    This covers species confirmation and quality control of whole genomes, MLST and cgMLST
+    to trace high-risk clones, resistance-gene and virulence-factor profiling, SNP phylogenies
+    of multidrug-resistant Candida auris, and RNA-seq of how bacteria respond to new
+    antibacterial agents. For hard-to-type isolates I combine Sanger and NGS amplicon data
+    and query pubMLST directly.
+  methods: ["Bacterial & fungal WGS", "MLST · cgMLST", "AMR & virulence genes", "MycoSNP · SNP phylogeny", "RNA-seq time course", "pubMLST API"]
+  projects:
+    - { title: "Genome analysis of antimicrobial-resistant pathogens (P. aeruginosa, E. coli, C. auris, PNA RNA-seq, phage hosts)", period: "2026.08 – 2026.12", partner: "KDCA National Institute of Health", note: "378 genomes + 21 RNA-seq samples" }
+    - { title: "MLST of vancomycin-resistant Enterococcus faecium", period: "2026.05 – 2026.10", partner: "KDCA National Institute of Health", note: "250 isolates" }
 
 - id: microbial-genomics
   label: "Microbial genomics"

@@ -2,12 +2,12 @@
 # 별(★), 언어, 최근 업데이트를 GitHub에서 자동으로 불러옵니다.
 # status: "Coming soon" 처럼 적으면 카드에 표시돼요 (저장소 공개 전 자리 잡기용).
 # ※ 아래는 이력서 기반 후보 — 워킹 디렉토리 정리 후 실제 저장소로 교체 예정
-- name: "Microbiome ML toolkit"
-  repo: ""
-  status: "Coming soon"
-  description: "Feature selection (iterative Random Forest + MaAsLin2) and classifier benchmarking for 16S microbiome data, from the gut-age and periodontitis studies."
-  tags: ["Python", "R", "16S rRNA"]
-  links: []
+- name: "Gut microbiome age-group classification"
+  repo: "Accugene-BILIMS/gut-microbiome-age-group-classification"
+  description: "Reproducible code for our Frontiers in Aging study: QIIME2 processing, nested cross-validation with in-fold genus selection and tuning, the 10-genus random forest, MaAsLin2 associations, and external validation."
+  tags: ["Python", "R", "16S rRNA", "scikit-learn"]
+  links:
+    - { label: "Zenodo DOI", url: "https://doi.org/10.5281/zenodo.24156865" }
 
 - name: "Nanopore viral assembly pipeline"
   repo: ""

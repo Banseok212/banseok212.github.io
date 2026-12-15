@@ -3,13 +3,14 @@
 # topics: 필터 버튼 이름 (Research의 topic과 맞추면 연결됨)
 # title 안의 *기울임* 은 학명 표기용
 # selected: true 면 Home의 Selected Publications에 나와요.
-- title: "Gut microbiome-based age prediction and longevity-associated taxonomic markers in a large-scale Korean cohort"
-  authors: "Ban Seok Lee, Jae-Won Jo, In Kyoung Cho, Hyeri Kim, Sun Jae Kwon"
-  venue: "Manuscript under review"
+- title: "Machine learning-based identification of a gut microbiome signature for age-group classification in a large Korean cohort"
+  authors: "Banseok Lee†, Jae-Won Jo†, In Kyoung Cho, Hyeri Kim, Sun Jae Kwon"
+  venue: "Frontiers in Aging"
   year: 2026
-  type: "Under review"
+  type: "Accepted"
   topics: ["Microbiome"]
-  note: "First author"
+  note: "† Co-first author · accepted 16 Nov 2026"
+  code: "https://github.com/Accugene-BILIMS/gut-microbiome-age-group-classification"
   selected: true
 
 - title: "Machine learning reveals microbiome differences by periodontitis severity"
