@@ -48,11 +48,14 @@
     to trace high-risk clones, resistance-gene and virulence-factor profiling, SNP phylogenies
     of multidrug-resistant Candida auris, and RNA-seq of how bacteria respond to new
     antibacterial agents. For hard-to-type isolates I combine Sanger and NGS amplicon data
-    and query pubMLST directly.
-  methods: ["Bacterial & fungal WGS", "MLST · cgMLST", "AMR & virulence genes", "MycoSNP · SNP phylogeny", "RNA-seq time course", "pubMLST API"]
+    and query pubMLST directly. I also led a KDCA project on tick-borne pathogens
+    (Borrelia, Rickettsia, Anaplasma), building a PacBio HiFi + Illumina hybrid assembly
+    pipeline and removing host reads from cell-cultured Rickettsia samples.
+  methods: ["Bacterial & fungal WGS", "MLST · cgMLST", "AMR & virulence genes", "MycoSNP · SNP phylogeny", "RNA-seq time course", "pubMLST API", "Hybrid assembly (HiFi + Illumina)", "Host-read removal"]
   projects:
     - { title: "Genome analysis of antimicrobial-resistant pathogens (P. aeruginosa, E. coli, C. auris, PNA RNA-seq, phage hosts)", period: "2026.08 – 2026.12", partner: "KDCA National Institute of Health", note: "378 genomes + 21 RNA-seq samples" }
     - { title: "MLST of vancomycin-resistant Enterococcus faecium", period: "2026.05 – 2026.10", partner: "KDCA National Institute of Health", note: "250 isolates" }
+    - { title: "Genetic characterization of tick-borne pathogens (Borrelia, Rickettsia, Anaplasma)", period: "2026.06 – 2026.12", partner: "KDCA National Institute of Health", note: "Hybrid WGS (PacBio HiFi + Illumina) · Sanger marker genes" }
 
 - id: microbial-genomics
   label: "Microbial genomics"

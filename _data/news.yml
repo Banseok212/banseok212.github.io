@@ -2,6 +2,9 @@
 - date: 2026-12-10
   tag: "Project"
   text: "Completed a KDCA genomics project on antimicrobial-resistant pathogens: whole-genome analysis of carbapenem-resistant P. aeruginosa and E. coli and multidrug-resistant Candida auris, plus RNA-seq of an antibacterial PNA."
+- date: 2026-12-04
+  tag: "Project"
+  text: "Completed a KDCA project on the genetic characterization of tick-borne pathogens (Borrelia, Rickettsia, Anaplasma) using hybrid PacBio HiFi + Illumina whole-genome sequencing and Sanger marker genes."
 - date: 2026-11-16
   tag: "Accepted"
   text: "Our gut-microbiome signature for age-group classification in a large Korean cohort is accepted in Frontiers in Aging (co-first author)."
