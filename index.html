@@ -5,6 +5,13 @@ layout: default
 <section class="hero">
   <canvas class="hero-canvas" aria-hidden="true"></canvas>
   <div class="hero-shade" aria-hidden="true"></div>
+  <div class="hud" aria-hidden="true">
+    <span>PLAYER <b>{{ site.data.profile.name | upcase }}</b></span>
+    <span>CLASS <b>BIOINFORMATICIAN</b></span>
+    <span>PUBS <b>×{{ site.data.publications.size | prepend: '0' | slice: -2, 2 }}</b></span>
+    <span>DNA <b id="hud-score">00000</b></span>
+  </div>
+  <div class="hud-hint" aria-hidden="true">▲ CLICK THE STAGE TO JUMP</div>
   <div class="wrap hero-inner">
     <span class="kicker"><span class="rule"></span>{{ site.title }} · {{ site.tagline }}</span>
     <div>
@@ -25,9 +32,12 @@ layout: default
     <div class="bento">
       {% for r in site.data.research %}
       <a class="bento-card" href="{{ '/research/' | relative_url }}#{{ r.id }}">
-        <div>
-          <div class="num">{{ r.label }}</div>
-          <h3>{{ r.title }}</h3>
+        <div class="card-top">
+          <div>
+            <div class="num">Stage {{ forloop.index }} · {{ r.label }}</div>
+            <h3>{{ r.title }}</h3>
+          </div>
+          {% include sprite.html id=r.id scale=4 %}
         </div>
         <div>
           <p>{{ r.summary }}</p>
@@ -43,7 +53,7 @@ layout: default
 <section class="section section-alt">
   <div class="wrap two-col">
     <div>
-      <div class="eyebrow">News</div>
+      <div class="eyebrow">News · Quest log</div>
       <h2 class="h3">Recent updates</h2>
       <ul class="news">
         {% for n in site.data.news limit: 6 %}
@@ -73,6 +83,7 @@ layout: default
 <section class="section">
   <div class="wrap">
     <div class="contact-card">
+      <div class="contact-sprites" aria-hidden="true"><canvas class="sprite" data-sprite="virus" data-scale="5"></canvas><canvas class="sprite" data-sprite="ecoli" data-scale="6"></canvas></div>
       <div class="eyebrow">Contact</div>
       <h2 class="h2 big">{{ h.contact_heading }}<br><em>{{ h.contact_heading_em }}</em></h2>
       <p class="lede">{{ h.contact_text }}</p>

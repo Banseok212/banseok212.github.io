@@ -7,5 +7,6 @@ layout: default
     <h1 class="display">{{ page.heading }}{% if page.heading_em %}<br><em>{{ page.heading_em }}</em>{% endif %}</h1>
     {% if page.intro %}<p class="lede">{{ page.intro }}</p>{% endif %}
   </div>
+  <canvas class="sprite page-sprite" data-sprite="{{ page.sprite | default: 'coccus' }}" data-scale="6" aria-hidden="true"></canvas>
 </section>
 {{ content }}

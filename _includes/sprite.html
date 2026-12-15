@@ -1,0 +1,9 @@
+{%- case include.id -%}
+{%- when 'microbiome-ml' -%}{%- assign spr = 'ecoli' -%}
+{%- when 'pathogen-genomics' -%}{%- assign spr = 'virus' -%}
+{%- when 'amr-genomics' -%}{%- assign spr = 'phage' -%}
+{%- when 'microbial-genomics' -%}{%- assign spr = 'yeast' -%}
+{%- when 'clinical-ngs' -%}{%- assign spr = 'dna' -%}
+{%- else -%}{%- assign spr = 'coccus' -%}
+{%- endcase -%}
+<canvas class="sprite" data-sprite="{{ spr }}" data-scale="{{ include.scale | default: 4 }}" aria-hidden="true"></canvas>
