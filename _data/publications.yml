@@ -1,4 +1,4 @@
-# 논문·학술 결과물. 연도별로 자동 정렬됩니다.
+# 논문·학술 결과물. 연도별로 묶고, 같은 해 안에서는 date(최신순)로 정렬됩니다.
 # type: Journal / In review / Patent / Thesis / Preprint / Poster / Talk ... (자유)
 # topics: 필터 버튼 이름 (Research의 topic과 맞추면 연결됨)
 # title 안의 *기울임* 은 학명 표기용
@@ -7,6 +7,7 @@
   authors: "Banseok Lee†, Jae-Won Jo†, In Kyoung Cho, Hyeri Kim, Sun Jae Kwon"
   venue: "Frontiers in Aging"
   year: 2026
+  date: "2026-11-16"
   type: "Accepted"
   topics: ["Microbiome"]
   note: "† Co-first author · accepted 16 Nov 2026"
@@ -17,15 +18,57 @@
   authors: "Soo Hyun Seo, Jae Won Lee, Sujin Oh, Jin-Sil Hong, Ban Seok Lee, Sun Jae Kwon, Keun-Suh Kim, Jung Soo Park, Ju Sun Heo, Ki Hoon Ahn, Hyo-Jung Lee, Kyoung Un Park"
   venue: "PLOS ONE"
   year: 2026
+  date: "2026-05-01"
   type: "Journal"
   topics: ["Microbiome"]
   url: "https://doi.org/10.1371/journal.pone.0349686"
   selected: true
 
+- title: "장 환경 개선에 유용한 신규 유산균 균주 및 이를 포함하는 조성물"
+  authors: "권순재, 김혜리, 최우진, 이승헌, 이반석, 조재원, 조인경"
+  venue: "Korean Patent (registered)"
+  year: 2026
+  date: "2026-08-19"
+  type: "Patent"
+  topics: ["Microbial taxonomy"]
+  note: "Lactiplantibacillus plantarum ACG1-383 · Reg. No. 10-3008530 · App. No. 10-2026-0039161"
+  url: "https://doi.org/10.8080/1020260039161"
+
+- title: "질염 예방 및 개선 효과를 가지는 신규 균주 및 이를 포함하는 조성물"
+  authors: "권순재, 김혜리, 최우진, 이승헌, 이반석, 조재원"
+  venue: "Korean Patent (registered)"
+  year: 2026
+  date: "2026-07-21"
+  type: "Patent"
+  topics: ["Microbial taxonomy"]
+  note: "Bacillus velezensis ACG1-33 · Reg. No. 10-2995623 · App. No. 10-2026-0033694"
+  url: "https://doi.org/10.8080/1020260033694"
+
+- title: "신규 유산균 및 이를 포함하는 근아세포 증식 및 근관 분화, 근위축 억제용 조성물"
+  authors: "권순재, 김혜리, 최우진, 이승헌, 최보빈, 이반석"
+  venue: "Korean Patent (registered)"
+  year: 2026
+  date: "2026-06-24"
+  type: "Patent"
+  topics: ["Microbial taxonomy"]
+  note: "Limosilactobacillus fermentum ACG1-189 · Reg. No. 10-2983569 · App. No. 10-2025-0185431"
+  url: "https://doi.org/10.8080/1020250185431"
+
+- title: "신규 유산균 및 이를 포함하는 근아세포 증식 및 근관 분화, 근위축 억제용 조성물"
+  authors: "권순재, 김혜리, 최우진, 이승헌, 최보빈, 이반석"
+  venue: "Korean Patent (registered)"
+  year: 2026
+  date: "2026-04-30"
+  type: "Patent"
+  topics: ["Microbial taxonomy"]
+  note: "Fructobacillus fructosus ACG3-100 · Reg. No. 10-2961976 · App. No. 10-2025-0185425"
+  url: "https://doi.org/10.8080/1020250185425"
+
 - title: "구강 바이오필름 분해 활성 및 구강 병원성 미생물을 억제하는 신규 유산균 및 이를 포함하는 조성물"
   authors: "권순재, 김혜리, 최우진, 이승헌, 최보빈, 이반석"
   venue: "Korean Patent (registered)"
   year: 2026
+  date: "2026-04-14"
   type: "Patent"
   topics: ["Microbial taxonomy"]
   note: "Reg. No. 10-2953906 · App. No. 10-2025-0171868"
@@ -34,6 +77,7 @@
   authors: "권순재, 김혜리, 최우진, 이승헌, 최보빈, 이반석"
   venue: "Korean Patent (registered)"
   year: 2026
+  date: "2026-04-13"
   type: "Patent"
   topics: ["Microbial taxonomy"]
   note: "Reg. No. 10-2953898 · App. No. 10-2025-0171867"
@@ -42,6 +86,7 @@
   authors: "권순재, 이재원, 이반석, 이재훈, 조광문, 김혜리"
   venue: "Korean Patent (application)"
   year: 2024
+  date: "2024-06-26"
   type: "Patent"
   topics: ["Microbiome"]
   note: "App. No. 10-2024-0083694 · Pub. No. 10-2026-0000857"
@@ -50,6 +95,7 @@
   authors: "Banseok Lee, Donghoon Shin, Juseong Kim, Su-Kyoung Shin, Hana Yi, Min-gyung Bae"
   venue: "International Journal of Systematic and Evolutionary Microbiology"
   year: 2024
+  date: "2024-01-30"
   type: "Journal"
   topics: ["Microbial taxonomy"]
   url: "https://doi.org/10.1099/ijsem.0.006255"
@@ -60,6 +106,7 @@
   authors: "Kwan Woo Kim, Banseok Lee, Sujeong Eom, Donghoon Shin, Changwoo Park, Seil Kim, Hana Yi"
   venue: "Scientific Reports"
   year: 2023
+  date: "2023-10-01"
   type: "Journal"
   topics: ["Viral genomics"]
   url: "https://doi.org/10.1038/s41598-023-45848-z"
@@ -69,5 +116,6 @@
   authors: "Banseok Lee"
   venue: "M.S. Thesis, Korea University"
   year: 2022
+  date: "2022-08-01"
   type: "Thesis"
   topics: ["Viral genomics"]

@@ -70,7 +70,7 @@ layout: default
     <div>
       <div class="eyebrow">Selected work</div>
       <h2 class="h3">Recent work</h2>
-      {% assign sel = site.data.publications | where: "selected", true | sort: "year" | reverse %}
+      {% assign sel = site.data.publications | where: "selected", true | sort: "date" | reverse %}
       <div class="pub-list compact">
         {% for p in sel limit: 5 %}{% include pub-item.html p=p show_year=true %}{% endfor %}
       </div>

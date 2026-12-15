@@ -8,7 +8,7 @@ heading: "Papers, patents"
 heading_em: "& everything in between."
 intro: "Peer-reviewed articles, manuscripts under review, patents, and my thesis. Use the filter to browse by research area."
 ---
-{% assign pubs = site.data.publications | sort: "year" | reverse %}
+{% assign pubs = site.data.publications | sort: "date" | reverse %}
 {% assign all_topics = "" | split: "" %}
 {% for p in pubs %}{% for t in p.topics %}{% assign all_topics = all_topics | push: t %}{% endfor %}{% endfor %}
 {% assign all_topics = all_topics | uniq | sort %}
