@@ -34,14 +34,7 @@
   --header-h: 76px;
   --px: 4px;                  /* 도트 한 칸 크기 */
 }
-@media (prefers-color-scheme: dark) {
-  :root:not([data-theme="light"]) {
-    --bg: #120f24; --bg-alt: #1a1535; --bg-raised: #221c42;
-    --ink: #fff6e0; --ink-soft: #d6cff2; --ink-muted: #a197cc;
-    --edge: #05040c; --line: #fff6e01f;
-    --accent: var(--mint); --accent-2: var(--pink); --accent-soft: #2ce8b51a; --chip-bg: #16122c;
-  }
-}
+/* 기본은 라이트 모드. 다크는 오른쪽 위 버튼으로만 켜짐(선택은 브라우저에 저장) */
 :root[data-theme="dark"] {
   --bg: #120f24; --bg-alt: #1a1535; --bg-raised: #221c42;
   --ink: #fff6e0; --ink-soft: #d6cff2; --ink-muted: #a197cc;
