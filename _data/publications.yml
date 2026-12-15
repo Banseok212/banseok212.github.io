@@ -92,14 +92,14 @@
   note: "App. No. 10-2024-0083694 · Pub. No. 10-2026-0000857"
 
 - title: "*Massilia litorea* sp. nov., *Marinobacter salinisoli* sp. nov. and *Rhodobacter xanthinilyticus* sp. nov., isolated from coastal environments"
-  authors: "Banseok Lee, Donghoon Shin, Juseong Kim, Su-Kyoung Shin, Hana Yi, Min-gyung Bae"
+  authors: "Banseok Lee†, Donghoon Shin†, Juseong Kim, Su-Kyoung Shin, Hana Yi, Min-gyung Bae"
   venue: "International Journal of Systematic and Evolutionary Microbiology"
   year: 2024
   date: "2024-01-30"
   type: "Journal"
   topics: ["Microbial taxonomy"]
   url: "https://doi.org/10.1099/ijsem.0.006255"
-  note: "Co-first author · published 30 Jan 2024"
+  note: "† Co-first author · published 30 Jan 2024"
   selected: true
 
 - title: "Universal primers for *Rift Valley fever virus* whole-genome sequencing"
